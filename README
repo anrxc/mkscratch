@@ -21,7 +21,7 @@ Usage:
         $ mkscratch -p custID666-foobar
         :: project management set to custID666-foobar/project.txt.gpg, creating
 
-        $ mkscratch -o custID1234-DR-PoC
+        $ mkscratch -p custID1234-DR-PoC
         ::: project custID1234-DR-PoC found, opening in editor
 
         $ mkscratch -l
@@ -41,7 +41,7 @@ Usage:
 
         $ mkscratch -o
         :: entered a new year, archiving scratchpads for 2024
-        :: scratchpad for today set to 01-05.txt, opening
+        :: scratchpad for today set to 01-06.txt.gpg, opening
 
 PGP mode dependencies:
 

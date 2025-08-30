@@ -148,9 +148,9 @@ function runemacs() {
 # Starting and using VIM
 function runvim() {
     if [ $usegui -gt 0 ]; then
-        vim "$1"
-    else
         gvim "$1"
+    else
+        vim "$1"
     fi
 
     exit 0

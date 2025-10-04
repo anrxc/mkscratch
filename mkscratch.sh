@@ -35,11 +35,11 @@ useefs=0
 format="org"
 # - desired main scratchpad name (with added extensions it will be
 #   e.g. pad.org, pad.txt, pad.txt.gpg, notes.org, notes.txt,
-#   notes.txt.gpg ...)
+#   notes.txt.gpg, notepad.org.gpg ...)
 scratch="pad"
 # - desired project management index document name (with added
 #   extensions it will be e.g. project.org, project.txt,
-#   project.org.gpg, project.txt.gpg ...)
+#   project.org.gpg, project.txt.gpg, index.org.gpg ...)
 project="project"
 # - desired working directories for scratchpads and project management
 workdir="${HOME}/work/pads"

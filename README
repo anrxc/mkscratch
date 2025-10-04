@@ -49,6 +49,14 @@ PGP mode dependencies:
 
         Emacs - https://www.gnu.org/software/emacs/manual/html_mono/epa.html
 
+Org-Mode (recommended text format):
+
+        Emacs - https://orgmode.org (bundled with Emacs)
+
+        VIM - https://github.com/jceb/vim-orgmode
+
 Example:
 
         https://sysphere.org/temp/OrgTutorial/screenshot.png
+
+        https://sysphere.org/temp/OrgTutorial/screenshotvim.gif
